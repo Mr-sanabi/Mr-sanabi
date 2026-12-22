@@ -15,7 +15,7 @@ I used TreeSize whenever a disk filled up, then decided to build my own. FileHar
 
 It started on December 8 as a Python app and moved to Rust and plain Win32 ten days later. An early Rust build needed 1.6 GB of RAM for that drive. I got it down to about 580 MB.
 
-[Download for Windows](https://github.com/Mr-sanabi/FileHarbor/releases/latest) · [Demo, 40 s](https://github.com/Mr-sanabi/FileHarbor/blob/main/docs/demo.mp4) · [Source](https://github.com/Mr-sanabi/FileHarbor)
+[Download for Windows](https://github.com/Mr-sanabi/FileHarbor/releases/latest) · [Demo, 40 s](https://github.com/Mr-sanabi/FileHarbor/blob/main/docs/demo.md) · [Source](https://github.com/Mr-sanabi/FileHarbor)
 
 ### Python tools
 
