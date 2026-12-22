@@ -1,9 +1,11 @@
+<p>
 <a href="https://github.com/Mr-sanabi/FileHarbor">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/scan-dark.svg">
     <img src="assets/scan-light.svg" width="100%" alt="My GitHub repositories shown as a FileHarbor disk scan">
   </picture>
 </a>
+</p>
 
 I'm Sanabi. I build tools that dig through messy data: disks, web pages, PDFs.
 
