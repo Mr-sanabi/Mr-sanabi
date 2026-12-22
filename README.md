@@ -29,6 +29,6 @@ It started on December 8 as a Python app and moved to Rust and plain Win32 ten d
 
 I build with AI agents, including Claude Code and Codex. What to build, how it should look and when it's done are my calls. Speed and memory get measured, and the [FileHarbor benchmarks](https://github.com/Mr-sanabi/FileHarbor#m55-scan-memory) include the memory target I missed.
 
-[sanabi.dev@proton.me](mailto:sanabi.dev@proton.me)
+[@sanabidev on X](https://x.com/sanabidev) · [sanabi.dev@proton.me](mailto:sanabi.dev@proton.me)
 
 <sub>The table at the top is real. [A script](scripts/build_card.py) rescans my repositories every Monday.</sub>
